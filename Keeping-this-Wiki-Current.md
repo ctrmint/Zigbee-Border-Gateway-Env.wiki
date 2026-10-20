@@ -10,6 +10,7 @@ Before acting on a procedure or capability claim, check:
 - [Firmware setup](https://github.com/ctrmint/Zigbee-Border-Gateway-Env/blob/main/docs/FIRMWARE_SETUP.md) and [SBC setup](https://github.com/ctrmint/Zigbee-Border-Gateway-Env/blob/main/docs/SBC_SETUP.md) for current commands.
 - [Device compatibility](https://github.com/ctrmint/Zigbee-Border-Gateway-Env/blob/main/docs/DEVICE_COMPATIBILITY.md) and dated [hardware validation](https://github.com/ctrmint/Zigbee-Border-Gateway-Env/blob/main/docs/HARDWARE_VALIDATION_2026-10-18.md) for model-specific support and test evidence.
 - [Operations](https://github.com/ctrmint/Zigbee-Border-Gateway-Env/blob/main/docs/OPERATIONS.md) and [System dashboard](https://github.com/ctrmint/Zigbee-Border-Gateway-Env/blob/main/docs/SYSTEM_DASHBOARD.md) for recovery, diagnostics and retention behavior.
+- [Starlink monitoring](https://github.com/ctrmint/Zigbee-Border-Gateway-Env/blob/main/docs/STARLINK_MONITORING.md) for local router/dish targets, optional dependencies, returned fields and firmware limitations.
 
 ## Update checklist
 
