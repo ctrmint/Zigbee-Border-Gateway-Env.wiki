@@ -20,6 +20,19 @@ ssh -L 8080:127.0.0.1:8080 USER@SBC_HOST
 
 Then open `http://127.0.0.1:8080` on the computer running SSH.
 
+## Optional Starlink monitoring
+
+Starlink monitoring is disabled until configured and does not require a Starlink
+cloud account. On Raspberry Pi OS, install `python3-grpcio` and
+`python3-protobuf` with apt, or install the repository's
+`requirements-starlink.txt` in the dashboard service's Python environment.
+Restart the service after installing packages. Under **Configuration & Setup
+→ Starlink**, enter the router and dish private IPv4 targets and ports
+independently. The usual defaults are `192.168.1.1:9000` for the router and
+`192.168.100.1:9200` for the dish; the actual route depends on the local
+Starlink network. See [Operating the system](Operating-the-System) for how to
+read partial telemetry results.
+
 ## Configure and flash the gateway
 
 Use the full [firmware build and flashing guide](https://github.com/ctrmint/Zigbee-Border-Gateway-Env/blob/main/docs/FIRMWARE_SETUP.md). Configure the S3 with the existing 2.4 GHz Wi-Fi network and a unique API token before building. Use the correct image for each chip. Reserve a stable DHCP address for the gateway and SBC.

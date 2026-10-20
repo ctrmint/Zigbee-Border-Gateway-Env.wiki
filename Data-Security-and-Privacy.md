@@ -6,6 +6,11 @@ The gateway exposes an authenticated API on the local network. The SBC calls it,
 
 The database contains device identifiers, inventory, readings and timestamps, dashboard preferences, locations, and operational records. Treat it and its backups as household data. The current system overview documents the tables, health checks and retention behavior.
 
+Optional Starlink monitoring polls configurable private-network router and dish
+endpoints. It is read-only and stores selected status fields and samples locally;
+it does not store dish identity, location or per-client identifiers. Dish
+metrics are terminal-reported and may be absent depending on firmware.
+
 ## Tokens and network access
 
 Use distinct, randomly generated gateway and dashboard tokens. Keep `.env` and service environment files private, restrict their permissions, and do not include tokens in screenshots, logs shared publicly or issue text.

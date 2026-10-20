@@ -6,6 +6,22 @@ After connecting, the dashboard opens the first saved location when locations ex
 
 Presentation profiles are selected at the top right and can keep separate layouts and display preferences. They are session-style convenience profiles, not accounts: there is no per-user login or authorization boundary, and all profiles share devices, locations and data.
 
+## Starlink monitoring
+
+The Starlink tab shows read-only data from the local router and dish APIs.
+Configure each target independently under **Configuration & Setup → Starlink**;
+the usual defaults are router `192.168.1.1:9000` and dish
+`192.168.100.1:9200`. Install the optional gRPC/protobuf runtime in the
+dashboard service's Python environment and restart that service if it was not
+already installed. Enable only the endpoint you want to monitor.
+
+Dish readings are supplied by terminal firmware and may be partial. A missing
+field is shown as unavailable; it does not mean zero, and it does not by itself
+mean the connection failed. Throughput is actual traffic at the sample time,
+not a speed test or maximum capacity. The dashboard stores samples locally for
+trend charts. Use the [Starlink monitoring guide](https://github.com/ctrmint/Zigbee-Border-Gateway-Env/blob/main/docs/STARLINK_MONITORING.md)
+for troubleshooting and exact collection limits.
+
 ## Pairing and commissioning
 
 Open the time-limited pairing window from Configuration & Setup, then put one device into pairing mode according to that product's instructions. Confirm that the gateway has registered it and discovered the expected endpoint and clusters. Avoid resetting already paired devices as a routine troubleshooting step.

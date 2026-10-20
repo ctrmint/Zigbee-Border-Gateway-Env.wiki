@@ -25,9 +25,18 @@ The React, Mantine and GridStack dashboard provides:
 - An **All** overview of sensor readings, designed as a compact, read-only page suitable for tablets.
 - Configuration and Setup for pairing, device inventory, location assignment, supported reporting configuration and device controls.
 - A System page with Raspberry Pi and SQLite health information, plus an operator-confirmed history purge workflow.
+- A **Starlink** tab beside System for read-only local router diagnostics and separate dish satellite-link telemetry.
 - Presentation profiles with per-profile dashboard preferences. Profiles are not logins: they do not authenticate users or restrict device access.
 
 Charts use measurements stored by the SBC with receipt timestamps. Missing data remains a gap; the dashboard does not fabricate samples to make a line look continuous. Gateway availability and the age of the last measurement are shown as different conditions.
+
+The Starlink tab polls the router and dish independently through their local
+gRPC endpoints. It can show router clients and network details, plus dish
+throughput, latency, packet loss, link state and obstruction when returned by
+the terminal. Dish fields are optional and firmware-dependent; a successful
+connection does not mean every metric is populated. The Pi stores local samples
+for charts. See the repository's [Starlink monitoring guide](https://github.com/ctrmint/Zigbee-Border-Gateway-Env/blob/main/docs/STARLINK_MONITORING.md)
+for defaults, setup and known limits.
 
 ## Zigbee and device functions
 
